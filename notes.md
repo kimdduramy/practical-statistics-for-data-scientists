@@ -4,7 +4,8 @@
 - 저장소 클론, `.venv` 가상환경 생성, requirements.txt 전부 설치 완료 (실패한 패키지 없음)
 - 파이썬 3.13 / pandas 3.1, numpy 2.5 등 책보다 최신 버전 → 경고나 결과 차이가 날 수 있음
 - 1장 코드 실행 확인: data 경로 정상
-- 공부 환경: 태블릿 + 구글 코랩. 코랩→GitHub 직접 저장은 팝업 문제로 안 됨 → .ipynb 다운로드 후 GitHub 웹에서 업로드
+- 공부 환경: 태블릿 + 구글 코랩 (노트북은 구글 드라이브 `ch1_EDA.ipynb`). 코랩→GitHub 직접 저장은 팝업 문제로 안 됨
+- 저장 방법: "올려줘"라고 하면 Claude가 드라이브에서 최신 노트북을 읽어 `my_work/`에 덮어쓰고 push (코랩에서 Ctrl+S 먼저)
 - 코랩 런타임이 끊기면 변수가 사라짐 → NameError 나면 런타임 → 모두 실행(Ctrl+F9)
 - 연습 코드 위치: `my_work/` (예: `my_work/ch1_eda.ipynb`), 노트북 커널: "PSDS (.venv)"
 
